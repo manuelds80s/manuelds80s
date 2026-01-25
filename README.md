@@ -7,7 +7,7 @@
 
 - 👨‍💻 All of my projects are available at [manuelds.it](manuelds.it)
 
-- 💬 Ask me about **C#, PHP**
+- 💬 Ask me about **C#, PHP, Java**
 
 - 📫 How to reach me **mameleds@gmail.com**
 
