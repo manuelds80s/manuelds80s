@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Manuel</h1>
 <h3 align="center">A passionate developer from Italy</h3>
 
-- 🔭 I’m currently working on **a Telegram Bot**
+- 🔭 I’m currently working on **my personal website**
 
 - 🌱 I’m currently learning **PHP**
 
